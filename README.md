@@ -85,10 +85,10 @@ pip install -r requirements.txt
 ```
 
 ### 2. Configurar Data Lake
-Asegúrate de definir la ruta base en `src/config.py` y colocar el archivo crudo de PaySim en `data/raw/`.
+Asegurarse de definir la ruta base en `src/config.py` y colocar el archivo crudo de PaySim en `data/raw/`.
 
 ### 3. Ejecutar Pipeline
-Abre y ejecuta secuencialmente las celdas en `pipeline.ipynb`:
+Abrir y ejecutar secuencialmente las celdas en `pipeline.ipynb`:
 1. **ETL Vectorizado:** Transforma 6.3M de filas a tensores dispersos en memoria sin exceder 12 GB RAM.
 2. **Entrenamiento:** Entrena con grupos de parámetros desacoplados y detención temprana.
 3. **Inferencia & Scoring:** Genera el archivo `logs/alertas_fraude_prioritarias.csv` con probabilidades de fraude $[0, 1]$ para auditoría.
