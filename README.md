@@ -1,7 +1,7 @@
 # PaySim-GNN: Topological Fraud & AML Detection Engine
 
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![PyG](https://img.shields.io/badge/PyTorch_Geometric-2.4%2B-3C2179?style=flat-square&logo=pytorch&logoColor=white)](https://pyg.org/)
+[![PyG](https://img.shields.io/badge/PyTorch_Geometric-2.4%2B-3C2179?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch-geometric.readthedocs.io/en/latest/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/)
 
